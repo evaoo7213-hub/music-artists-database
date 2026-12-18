@@ -41,11 +41,11 @@ erDiagram
 
 | File | Content |
 |---|---|
-| `task1together.sql` | database, tables (PK, FK, junction table, data types), unique and non-unique indexes |
-| `task2together.sql` | multi-row `INSERT`, `UPDATE`, `DELETE`, `TRUNCATE` |
-| `task3together.sql` | `SELECT` with COUNT / SUM / AVG / MIN / MAX, `GROUP BY`, `HAVING`, `ORDER BY` ASC and DESC, pagination (`OFFSET ... FETCH NEXT`) |
-| `task4together.sql` | `INNER`, `LEFT`, `RIGHT JOIN`, three-table join, view `vw_ArtistProfile` |
-| `task5together.sql` | function `fn_Age`, procedure `usp_AddSelfWrittenSongs` with a manual transaction, trigger `trg_Artists_SongsChange` |
+| `task1.sql` | database, tables (PK, FK, junction table, data types), unique and non-unique indexes |
+| `task2.sql` | multi-row `INSERT`, `UPDATE`, `DELETE`, `TRUNCATE` |
+| `task3.sql` | `SELECT` with COUNT / SUM / AVG / MIN / MAX, `GROUP BY`, `HAVING`, `ORDER BY` ASC and DESC, pagination (`OFFSET ... FETCH NEXT`) |
+| `task4.sql` | `INNER`, `LEFT`, `RIGHT JOIN`, three-table join, view `vw_ArtistProfile` |
+| `task5.sql` | function `fn_Age`, procedure `usp_AddSelfWrittenSongs` with a manual transaction, trigger `trg_Artists_SongsChange` |
 
 ## Data sources
 
