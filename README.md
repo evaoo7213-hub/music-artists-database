@@ -51,9 +51,3 @@ erDiagram
 
 Birth dates, stage names and debut years come from Wikipedia. `SelfWrittenSongs` is the number of songs
 registered under the artist's name in KOMCA (Korea Music Copyright Association) where available.
-
-## How to run
-
-1. Open SQL Server Management Studio and connect to your server.
-2. Open the files in the order above and execute each one (or run it block by block).
-3. The first file drops and recreates `MusicArtistsDB`, so the whole project can be re-run at any time.
